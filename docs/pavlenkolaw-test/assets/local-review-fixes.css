@@ -1,0 +1,29 @@
+/* Main V1: photographic subject over a scalable CSS background. */
+.law-hero__web-portrait{display:none}
+@media(min-width:768px){
+ #rec1304793161.law-hero{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 74% 44%,#34302d 0%,#242221 34%,#1d1c1b 70%)}
+ #rec1304793161.law-hero::before{content:none}
+ .law-hero__inner{z-index:1;min-height:clamp(600px,90svh,840px);box-sizing:border-box}
+ .law-hero__web-portrait{display:block;position:absolute;bottom:0;right:max(24px,calc((100vw - 1160px)/2));width:clamp(340px,38vw,520px);height:calc(100% - 48px);object-fit:contain;object-position:center bottom;pointer-events:none;mask-image:linear-gradient(to bottom,#000 0%,#000 82%,transparent 100%)}
+}
+@media(min-width:768px) and (max-width:1199px){
+ .law-hero__inner{min-height:clamp(520px,68vw,680px)}
+ .law-hero__web-portrait{right:24px;width:44%;height:calc(100% - 48px)}
+}
+/* A low checkup banner with the complete artwork contained in its own column. */
+#rec898031875 .local-offer{grid-template-columns:1.15fr 1fr;min-height:280px;align-items:center;overflow:hidden}
+#rec898031875 .local-offer>div{padding:32px}
+#rec898031875 .local-offer>.local-photo{display:block;width:100%;height:280px;max-width:100%;aspect-ratio:auto;object-fit:contain;object-position:center;align-self:center;justify-self:center;margin:0;padding:16px;box-sizing:border-box}
+@media(max-width:767px){
+ #rec898031875 .local-offer{grid-template-columns:1fr;min-height:0}
+ #rec898031875 .local-offer>div{padding:24px 20px 8px}
+ #rec898031875 .local-offer>.local-photo{width:100%;max-width:100%;height:240px;padding:12px 16px 16px;aspect-ratio:auto;object-fit:contain}
+}
+/* Intro always covers the visual viewport, even when mobile browser bars change. */
+#rec641836306{position:fixed!important;inset:0!important;z-index:100005!important;width:100%;height:100vh;height:100dvh;min-height:0!important;background:#141414;display:grid;place-items:center;box-sizing:border-box;padding:24px}
+#rec641836306[hidden]{display:none!important}
+.local-intro__brand{display:flex;flex-direction:column;align-items:center;gap:24px;width:min(100%,360px)}
+.local-intro__mark{display:block;width:80px;height:auto}
+.local-intro__name{display:block;width:100%;height:auto}
+html{scroll-padding-top:0!important}
+#rec641125656,#rec641463174,#rec641556601{scroll-margin-top:0}

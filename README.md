@@ -100,3 +100,9 @@ Current /bita controls: plastic31, three-key ruby panel. The existing charge ren
 - Three-column minus / plus / strike console. Satin brushed aluminium adjust keys, dark anodized-metal strike, translucent frosted-plastic tray. Larger 76 px keys (68 px on narrow screens).
 - Actual Bitcount variable font, OFL, self-hosted WOFF2 subset (11,216 bytes), no font CDN requests. Per-character diode flicker on press and while charging; reduced motion disables flicker. Existing whole-tray lightning and result effects preserved.
 - Syntax and slammer-placement tests pass. Browser 508×987: visible collapsed row, tap to expand, purple selection, layer 2→5, 1.7 s strike and collapse with still-visible slammers; no JS/GLSL errors.
+
+
+## 2026-12-06 · Павленко: тест для согласования
+- /pavlenkolaw-test/ — отдельная основная адаптивная версия сайта юридического бюро. Название вкладки: «Павленко — юридическое бюро · тест».
+- Источник: /Users/nomosolov/Documents/Codex/2026-10-23/pavlenko-law/outputs/pavlenkolaw-netlify/dist. Пути ресурсов адаптированы под подкаталог.
+- Домен pavlenkolaw.ru, DNS и почта не изменяются. В тесте meta robots noindex,nofollow.

@@ -180,3 +180,6 @@ Manrope из Google Fonts хранится локально вместе с SIL 
 - Three-column minus / plus / strike console. Satin brushed aluminium adjust keys, dark anodized-metal strike, translucent frosted-plastic tray. Larger 76 px keys (68 px on narrow screens).
 - Actual Bitcount variable font, OFL, self-hosted WOFF2 subset (11,216 bytes), no font CDN requests. Per-character diode flicker on press and while charging; reduced motion disables flicker. Existing whole-tray lightning and result effects preserved.
 - Syntax and slammer-placement tests pass. Browser 508×987: visible collapsed row, tap to expand, purple selection, layer 2→5, 1.7 s strike and collapse with still-visible slammers; no JS/GLSL errors.
+
+## 2026-12-06 · /pavlenkolaw-test/
+Добавлена отдельная согласованная основная версия сайта бюро Павленко: веб, планшет и мобилка; CSS-фон, отдельная фигура, исправленные якоря, компактный чекап и заставка 100dvh. Ресурсы и внутренние страницы локализованы под подкаталог; noindex. Остальные разделы не менялись.
